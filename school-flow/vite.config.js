@@ -6,12 +6,12 @@ export default defineConfig({
   server: {
     port: 5173,
     proxy: {
-      '/students':    { target: 'https://caryl-unbrave-eldon.ngrok-free.dev', changeOrigin: true },
-      '/teachers':    { target: 'https://caryl-unbrave-eldon.ngrok-free.dev', changeOrigin: true },
-      '/courses':     { target: 'https://caryl-unbrave-eldon.ngrok-free.dev', changeOrigin: true },
-      '/classrooms':  { target: 'https://caryl-unbrave-eldon.ngrok-free.dev', changeOrigin: true },
-      '/enrollments': { target: 'https://caryl-unbrave-eldon.ngrok-free.dev', changeOrigin: true },
-      '/users':       { target: 'https://caryl-unbrave-eldon.ngrok-free.dev', changeOrigin: true },
+      '/students':    { target: 'https://school-flow-3.onrender.com', changeOrigin: true },
+      '/teachers':    { target: 'https://school-flow-3.onrender.com', changeOrigin: true },
+      '/courses':     { target: 'https://school-flow-3.onrender.com', changeOrigin: true },
+      '/classrooms':  { target: 'https://school-flow-3.onrender.com', changeOrigin: true },
+      '/enrollments': { target: 'https://school-flow-3.onrender.com', changeOrigin: true },
+      '/users':       { target: 'https://school-flow-3.onrender.com', changeOrigin: true },
     },
   },
 });
